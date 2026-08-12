@@ -6,9 +6,9 @@ from flask import Flask, jsonify, request
 app = Flask(__name__)
 
 
-TITLE_ID = "Your Title id"
-SECRET_KEY = "You Title id Secret Key"
-API_KEY = "Your Oculus Api Key"
+TITLE_ID = "8234B"
+SECRET_KEY = "XDNAYRAX68A5ED4TJXZ1QQ8CRGUSZCNKO8NWJUPE3D5RO4E17B"
+API_KEY = "e008d26184d4740bb150d31f098734be"
 
 def get_auth_headers():
     return {"Content-Type": "application/json", "X-SecretKey": SECRET_KEY}
